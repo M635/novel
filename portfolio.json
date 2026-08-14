@@ -1,0 +1,24 @@
+{
+  "initial_capital": 100000,
+  "cash": 34538,
+  "positions": [
+    {
+      "name": "东方国信",
+      "code": "sz300166",
+      "shares": 1000,
+      "cost_price": 19.03
+    },
+    {
+      "name": "中国平安",
+      "code": "sh601318",
+      "shares": 500,
+      "cost_price": 51.16
+    },
+    {
+      "name": "隆基绿能",
+      "code": "sh601012",
+      "shares": 3200,
+      "cost_price": 12.61
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-07-20",
+  "initial_capital": 100000,
+  "cash": 34538,
+  "total_assets": 109813.0,
+  "positions": [
+    {
+      "code": "sz300166",
+      "shares": 1000,
+      "cost_price": 19.03,
+      "current_price": 12.48,
+      "market_value": 12480.0
+    },
+    {
+      "code": "sh601318",
+      "shares": 500,
+      "cost_price": 51.16,
+      "current_price": 50.71,
+      "market_value": 25355.0
+    },
+    {
+      "code": "sh601012",
+      "shares": 3200,
+      "cost_price": 12.61,
+      "current_price": 11.7,
+      "market_value": 37440.0
+    }
+  ]
+}
